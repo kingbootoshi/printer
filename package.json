@@ -1,0 +1,34 @@
+{
+  "name": "printer",
+  "version": "1.0.0",
+  "description": "ai in a printer",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "experiment": "tsx src/experiment.ts",
+    "print": "tsx print_hello.ts",
+    "print:python": "python print_hello.py"
+  },
+  "keywords": [
+    "pdf",
+    "printer",
+    "macos",
+    "airprint"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^22.10.1",
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^17.2.3",
+    "openai": "^4.73.1",
+    "openpipe": "^1.0.0",
+    "pdfkit": "^0.15.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/pdfkit": "^0.13.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
